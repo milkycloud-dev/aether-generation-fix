@@ -1,0 +1,30 @@
+modLoader="javafml"
+loaderVersion="[1,)"
+license="All Rights Reserved"
+
+[[mods]]
+modId="notebuns_aetherfix"
+version="1.0.0"
+displayName="Aether Generation Fix"
+authors="milkycloud-dev"
+logoFile="notebuns_aetherfix_icon.png"
+displayURL="https://github.com/milkycloud-dev/aether-generation-fix"
+description='''Генерация Aether без синхронного ожидания соседних чанков: фильтр подземелий получает менеджер структур области генерации. Только сервер.'''
+displayTest="IGNORE_ALL_VERSION"
+
+[[mixins]]
+    config="notebuns_aetherfix.mixins.json"
+
+[[dependencies.notebuns_aetherfix]]
+    modId="neoforge"
+    type="required"
+    versionRange="[21.1,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.notebuns_aetherfix]]
+    modId="aether"
+    type="optional"
+    versionRange="[0,)"
+    ordering="AFTER"
+    side="BOTH"
