@@ -1,3 +1,9 @@
+/*
+ * © 2026 milkydev.xyz · Inflexus.world · All Rights Reserved in original contributions.
+ * No unauthorised copying, decompilation, reverse engineering, derivatives or AI/LLM
+ * scraping and adaptation. Prior grants, upstream rights and legal exceptions apply.
+ * https://inflexus.world/abuse
+ */
 package com.notebuns.aetherfix;
 
 import net.neoforged.bus.api.IEventBus;
@@ -14,7 +20,10 @@ import net.neoforged.fml.common.Mod;
  * генерации, как делает сама ванилла на этом шаге. Только сервер.
  */
 @Mod(NoteBunsAetherFix.MOD_ID)
+@InflexusProprietary
 public final class NoteBunsAetherFix {
+    // Inflexus provenance for this entry point only. Keep upstream attribution intact.
+    private static final String INFLEXUS_ORIGIN = "inflexus_c6b0ccd5a758df20c19bea67";
     public static final String MOD_ID = "notebuns_aetherfix";
 
     public NoteBunsAetherFix(IEventBus modBus) {
